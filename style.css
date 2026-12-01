@@ -584,4 +584,50 @@ main {
     background-color: #0f172a;
   }
 }
+
+@media (forced-colors: active) {
+  .site-header,
+  .card,
+  #dovednosti,
+  footer {
+    background-color: Canvas;
+    color: CanvasText;
+    border: 0.125rem solid CanvasText;
+    box-shadow: none;
+  }
+
+  img,
+  th,
+  td {
+    border-color: CanvasText;
+    box-shadow: none;
+  }
+
+  thead th {
+    background-color: Canvas;
+    color: CanvasText;
+  }
+
+  .site-header nav a {
+    background-color: Canvas;
+    color: LinkText;
+    border: 0.125rem solid ButtonBorder;
+    backdrop-filter: none;
+  }
+
+  .site-header nav a:hover {
+    background-color: Highlight;
+    color: HighlightText;
+    border-color: Highlight;
+  }
+
+  a {
+    color: LinkText;
+  }
+
+  :focus-visible {
+    outline: 0.2rem solid Highlight;
+    outline-offset: 0.2rem;
+  }
+}
 }
