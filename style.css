@@ -406,4 +406,182 @@ main {
   tbody tr:hover {
     background-color: #241736;
   }
+
+  @media (prefers-contrast: more) {
+  :root {
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --text: #000000;
+    --text-muted: #000000;
+    --border: #000000;
+    --primary: #000000;
+    --accent-cyan: #000000;
+    --accent-pink: #000000;
+    --accent-lime: #000000;
+    --link: #0000ee;
+    --link-hover: #551a8b;
+    --focus-ring: #000000;
+    --header-bg: #000000;
+    --card-shadow: none;
+  }
+
+  body,
+  .site-header,
+  thead th,
+  footer {
+    background-image: none;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #000000;
+  }
+
+  .site-header,
+  footer {
+    background-color: #000000;
+    color: #ffffff;
+    border-color: #ffffff;
+    box-shadow: none;
+  }
+
+  .site-header h1,
+  .site-header p,
+  footer,
+  footer p {
+    color: #ffffff;
+    text-shadow: none;
+  }
+
+  .site-header nav a {
+    background-color: #000000;
+    color: #ffffff;
+    border: 0.125rem solid #ffffff;
+    text-decoration: underline;
+  }
+
+  .site-header nav a:hover {
+    background-color: #ffffff;
+    color: #000000;
+  }
+
+  .card,
+  #dovednosti,
+  img,
+  th,
+  td {
+    background-color: #ffffff;
+    color: #000000;
+    border-width: 0.125rem;
+    border-color: #000000;
+    box-shadow: none;
+  }
+
+  h2,
+  h3,
+  caption,
+  tbody th {
+    color: #000000;
+  }
+
+  thead th {
+    background-color: #000000;
+    color: #ffffff;
+    border-color: #000000;
+  }
+
+  tbody tr:nth-child(even),
+  tbody tr:hover {
+    background-color: #ffffff;
+  }
+
+  a {
+    color: #0000ee;
+    text-decoration: underline;
+    text-decoration-thickness: 0.15rem;
+  }
+
+  a:hover {
+    color: #551a8b;
+  }
+
+  .skip-link {
+    background-color: #000000;
+    color: #ffffff;
+    border: 0.15rem solid #ffffff;
+    box-shadow: none;
+  }
+
+  :focus-visible {
+    outline: 0.25rem solid #000000;
+    outline-offset: 0.2rem;
+  }
+}
+
+@keyframes jemny-pruvodce {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.site-header {
+  background-size: 140% 140%;
+  animation: jemny-pruvodce 14s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .site-header {
+    animation: none;
+    background-size: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+  }
+
+  .card:hover,
+  .site-header nav a:hover {
+    transform: none;
+  }
+}
+
+.site-header nav a {
+  backdrop-filter: blur(0.4rem);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .site-header nav a {
+    backdrop-filter: none;
+    background-color: #1e1b4b;
+  }
+
+  .site-header nav a:hover {
+    background-color: var(--accent-cyan);
+    color: #0f172a;
+  }
+
+  .card,
+  #dovednosti,
+  .site-header,
+  footer {
+    background-color: var(--surface);
+  }
+
+  .site-header,
+  footer {
+    background-color: #0f172a;
+  }
+}
 }
