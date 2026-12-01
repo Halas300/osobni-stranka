@@ -118,7 +118,7 @@ p {
   background: var(--header-bg);
   color: #ffffff;
   border-bottom: 0.25rem solid var(--accent-cyan);
-  padding: 2rem 1rem;
+  padding: 1.5rem 1rem;
   text-align: center;
   box-shadow: 0 0.75rem 2rem rgba(15, 23, 42, 0.25);
 }
@@ -145,13 +145,13 @@ p {
   margin: 0;
   padding: 0;
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.75rem 1rem;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.6rem;
 }
 
 .site-header nav a {
-  display: inline-block;
+  display: block;
   padding: 0.45rem 1rem;
   color: #ffffff;
   background-color: rgba(255, 255, 255, 0.12);
@@ -168,13 +168,13 @@ p {
 }
 
 main {
-  max-width: 68rem;
+  max-width: 72rem;
   margin-inline: auto;
-  padding: 2rem 1rem 3.5rem;
+  padding: 1.25rem 0.75rem 2.5rem;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   align-items: stretch;
-  gap: 1.5rem;
+  gap: 1.25rem;
 }
 
 #dovednosti {
@@ -187,24 +187,10 @@ main {
   overflow-x: auto;
 }
 
-#projekty,
-#kontakt {
-  grid-column: 1 / -1;
-}
-
-#kontakt {
-  border-top-color: var(--accent-cyan);
-}
-
 #projekty {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.25rem;
-}
-
-#projekty > h2,
-#projekty .featured-project {
-  grid-column: 1 / -1;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.1rem;
 }
 
 #projekty > h2 {
@@ -236,6 +222,10 @@ main {
 
 #projekty article.card:nth-of-type(3) {
   border-top-color: var(--accent-lime);
+}
+
+#kontakt {
+  border-top-color: var(--accent-cyan);
 }
 
 table {
@@ -296,4 +286,60 @@ footer p {
   max-width: 68rem;
   margin-inline: auto;
   margin-bottom: 0;
+}
+
+@media (min-width: 36em) {
+  .site-header {
+    padding: 2rem 1.25rem;
+  }
+
+  .site-header nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem 1rem;
+  }
+
+  .site-header nav a {
+    display: inline-block;
+  }
+
+  main {
+    padding: 1.75rem 1.25rem 3rem;
+    gap: 1.5rem;
+  }
+}
+
+@media (min-width: 52em) {
+  main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #projekty,
+  #kontakt {
+    grid-column: 1 / -1;
+  }
+
+  #projekty {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  #projekty > h2,
+  #projekty .featured-project {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 68em) {
+  main {
+    padding-inline: 1.5rem;
+    gap: 1.75rem;
+  }
+
+  .card,
+  #dovednosti {
+    padding: 1.75rem;
+  }
 }
