@@ -286,6 +286,21 @@ footer p {
   max-width: 68rem;
   margin-inline: auto;
   margin-bottom: 0;
+
+main {
+  max-width: 72rem;
+  margin-inline: auto;
+  padding: 1.25rem 0.75rem 2.5rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+  gap: 1.25rem;
+}
+
+#projekty {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.1rem;
 }
 
 @media (min-width: 36em) {
@@ -342,4 +357,5 @@ footer p {
   #dovednosti {
     padding: 1.75rem;
   }
+}
 }
