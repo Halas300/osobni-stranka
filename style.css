@@ -630,4 +630,58 @@ main {
     outline-offset: 0.2rem;
   }
 }
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --bg: #000000;
+    --surface: #000000;
+    --text: #ffffff;
+    --text-muted: #ffffff;
+    --border: #ffffff;
+    --primary: #ffffff;
+    --accent-cyan: #ffffff;
+    --accent-pink: #ffffff;
+    --accent-lime: #ffffff;
+    --link: #ffff00;
+    --link-hover: #ffffff;
+    --focus-ring: #ffff00;
+    --header-bg: #000000;
+    --card-shadow: none;
+  }
+
+  body,
+  .site-header,
+  thead th,
+  footer {
+    background-image: none;
+    animation: none;
+  }
+
+  body,
+  .card,
+  #dovednosti,
+  .site-header,
+  .site-header nav a,
+  thead th,
+  th,
+  td,
+  footer {
+    background-color: #000000;
+    color: #ffffff;
+    border-color: #ffffff;
+    box-shadow: none;
+    backdrop-filter: none;
+  }
+
+  a,
+  .site-header nav a {
+    color: #ffff00;
+    text-decoration: underline;
+  }
+
+  :focus-visible {
+    outline: 0.25rem solid #ffff00;
+    outline-offset: 0.2rem;
+  }
+}
 }
