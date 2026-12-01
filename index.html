@@ -3,59 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO (tmavý režim): po přidání tmavého schématu změňte content na "light dark" -->
   <meta name="color-scheme" content="light">
   <title>Jiří Halásek – osobní stránka</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <a class="skip-link" href="#obsah">Přejít na obsah</a>
 
   <header class="site-header">
     <h1>Jiří Halásek</h1>
-    <p>Student IT na SPŠE Ječná, vývojář aplikací a závodník v BMX.</p>
+    <p lang="en">My enemies are many, my equals are none.</p>
     <nav aria-label="Hlavní navigace">
       <ul>
         <li><a href="#o-mne">O mně</a></li>
-        <li><a href="#projekty">Projekty</a></li>
         <li><a href="#dovednosti">Dovednosti</a></li>
+        <li><a href="#projekty">Projekty</a></li>
         <li><a href="#kontakt">Kontakt</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="obsah">
-
     <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
       <h2 id="o-mne-nadpis">O mně</h2>
-      <!-- Fotka - nezapomeň si do složky img nahrát svou profilovku jako profilovka.jpg -->
-      <img src="img/profilovka.jpg" alt="Portrét Jiřího Haláska">
-      <p>Jsem studentem informačních technologií se specializací na programování a digitální technologie. Nejraději tvořím desktopové aplikace v Javě (Swing), pracuji s databázemi (SQLite, MSSQL) a vyvíjím weby. Když zrovna nesedím u kódu, najdete mě s číslem 300 na BMX dráze v Řepích, na fotbalovém hřišti za Prague Raptors nebo v posilovně Form Factory.</p>
-    </section>
-
-    <section id="projekty" aria-labelledby="projekty-nadpis">
-      <h2 id="projekty-nadpis">Projekty</h2>
-      
-      <article class="card">
-        <h3>Docházkový systém Žalovníček</h3>
-        <!-- Nezapomeň si do složky img nahrát screenshot aplikace jako zalovnicek.jpg -->
-        <img src="img/zalovnicek.jpg" alt="Ukázka rozhraní aplikace Žalovníček">
-        <p>Desktopová aplikace v Javě (Swing, FlatDarkLaf) s napojením na SQLite databázi. Systém komunikuje přes SPI s vývojovou deskou ESP32 a RFID čtečkou pro evidenci příchodů.</p>
-      </article>
-
-      <article class="card">
-        <h3>Nutriční aplikace Halas</h3>
-        <!-- Nezapomeň si do složky img nahrát screenshot aplikace jako halas.jpg -->
-        <img src="img/halas.jpg" alt="Ukázka aplikace Halas s encyklopedií suplementů">
-        <p>Vlastní encyklopedie sportovních doplňků stravy a nástroj pro jejich správu. Vytvořeno v Javě s využitím SwingWorker multithreadingu, Google Gemini API a napojením na MSSQL databázi.</p>
-      </article>
-
-      <article class="card">
-        <h3>Web Horská chata Vyhlídka</h3>
-        <!-- Nezapomeň si do složky img nahrát screenshot webu jako chata.jpg -->
-        <img src="img/chata.jpg" alt="Screenshot responzivního webu horské chaty">
-        <p>Responzivní webová stránka využívající moderní CSS Grid a Flexbox rozložení. Projekt obsahuje podporu pro tmavý režim a interaktivní navigační prvky.</p>
-      </article>
+      <img src="Ja.png" alt="Portrét Jiřího Haláska" height="300">
+      <p>
+        Studuji informační a komunikační technologie na SPŠE Ječná v Praze.
+        Baví mě programování, práce s daty a 3D modelování. Mimo školu závodím na BMX dráze, hraju
+        fotbal a chodím do posilovny.
+      </p>
     </section>
 
     <section id="dovednosti" aria-labelledby="dovednosti-nadpis">
@@ -70,37 +46,75 @@
         </thead>
         <tbody>
           <tr>
-            <th scope="row">Java (Swing, OOP)</th>
+            <th scope="row">Java (OOP, Swing, JSON)</th>
             <td>Pokročilý</td>
           </tr>
           <tr>
-            <th scope="row">HTML & CSS (Grid, Flexbox)</th>
-            <td>Pokročilý</td>
-          </tr>
-          <tr>
-            <th scope="row">Git & Linux (CLI)</th>
+            <th scope="row">3D modelování a animace (Blender)</th>
             <td>Středně pokročilý</td>
+          </tr>
+          <tr>
+            <th scope="row">HTML &amp; CSS (Grid, Flexbox)</th>
+            <td>Pokročilý</td>
           </tr>
           <tr>
             <th scope="row">Databáze (SQLite, MSSQL)</th>
             <td>Středně pokročilý</td>
           </tr>
           <tr>
-            <th scope="row">C# & Unity 3D</th>
-            <td>Základy</td>
+            <th scope="row">Git &amp; Linux (CLI)</th>
+            <td>Středně pokročilý</td>
+          </tr>
+          <tr>
+            <th scope="row">LaTeX, Excel a nástroje AI</th>
+            <td>Pokročilý</td>
           </tr>
         </tbody>
       </table>
     </section>
 
+    <section id="projekty" aria-labelledby="projekty-nadpis">
+      <h2 id="projekty-nadpis">Projekty</h2>
+
+      <article class="card featured-project">
+        <h3>Nutriční aplikace Halas</h3>
+        <img src="3.png" alt="Encyklopedie sportovních doplňků stravy v aplikaci Halas" height="300">
+        <p>
+          Encyklopedie doplňků stravy a nástroj pro jejich správu v Javě se SwingWorker
+          multithreadingem, napojením na Gemini API a databází MSSQL.
+        </p>
+        <p><a href="https://github.com/Halas300/2D-Suplementy">Repozitář projektu 2D-suplementy na GitHubu</a></p>
+      </article>
+
+      <article class="card">
+        <h3>Farming simulator v Javě</h3>
+        <img src="1.png" alt="Textová hra na téma Farming simulator" height="300">
+        <p>
+          Konzolová a textová hra v Javě na téma Farming simulátor.
+          Hráč simuluje 100 dní na farmě, o kterou se musí starat.
+        </p>
+        <p><a href="https://github.com/Halas300">Repozitář projektu Farming simulator na GitHubu</a></p>
+      </article>
+
+      <article class="card">
+        <h3>F1 hra v Javě</h3>
+        <img src="2.png" alt="Textová hra na téma Formula 1" height="300">
+        <p>
+          Konzolová a textová hra v Javě využívající načítání dat z JSON,
+          simulaci opotřebení pneumatik a herní logiku.
+        </p>
+        <p><a href="https://github.com/Halas300/F1Velkefinale">Repozitář projektu F1 Velke finale na GitHubu</a></p>
+      </article>
+    </section>
+
     <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
       <h2 id="kontakt-nadpis">Kontakt</h2>
       <address>
-        <p>E-mail: <a href="mailto:vas@email.cz">halas300bmx@email.cz</a></p>
-        <p>Lokalita: Praha, Česká republika</p>
+        <p>E-mail: <a href="mailto:Halas300bmx@gmail.com">Halas300bmx@gmail.com</a></p>
+        <p>Telefon: <a href="tel:+420736710155">+420 736 710 155</a></p>
+        <p>Lokalita: Praha 4, 140 00, Česká republika</p>
       </address>
     </section>
-
   </main>
 
   <footer>
