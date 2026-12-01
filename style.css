@@ -8,7 +8,7 @@
   --accent-cyan: #06b6d4;
   --accent-pink: #db2777;
   --accent-lime: #65a30d;
-  --link: #005e09;
+  --link: #197dbb;
   --link-hover: #be185d;
   --focus-ring: #f59e0b;
   --header-bg: linear-gradient(135deg, #0f172a 0%, #312e81 52%, #701a75 100%);
@@ -286,6 +286,24 @@ footer p {
   max-width: 68rem;
   margin-inline: auto;
   margin-bottom: 0;
+<<<<<<< HEAD
+=======
+
+main {
+  max-width: 72rem;
+  margin-inline: auto;
+  padding: 1.25rem 0.75rem 2.5rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+  gap: 1.25rem;
+}
+
+#projekty {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.1rem;
+>>>>>>> 533f471a8cde5246a8a0864e5a8b325d21821d13
 }
 
 @media (min-width: 36em) {
@@ -391,9 +409,14 @@ footer p {
   tbody tr:hover {
     background-color: #241736;
   }
+<<<<<<< HEAD
 }
 
 @media (prefers-contrast: more) {
+=======
+
+  @media (prefers-contrast: more) {
+>>>>>>> 533f471a8cde5246a8a0864e5a8b325d21821d13
   :root {
     --bg: #ffffff;
     --surface: #ffffff;
@@ -669,4 +692,8 @@ footer p {
     outline: 0.25rem solid #ffff00;
     outline-offset: 0.2rem;
   }
+<<<<<<< HEAD
+=======
+}
+>>>>>>> 533f471a8cde5246a8a0864e5a8b325d21821d13
 }
